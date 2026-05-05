@@ -1,0 +1,17 @@
+2026-05-05 11:21:06 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLDataException: Parameter "#1" is not set; SQL statement:
+SELECT * FROM quizzes WHERE id = ? [90012-214]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:646)
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:477)
+	at org.h2.message.DbException.get(DbException.java:223)
+	at org.h2.message.DbException.get(DbException.java:199)
+	at org.h2.expression.Parameter.checkSet(Parameter.java:75)
+	at org.h2.command.Prepared.checkParameters(Prepared.java:207)
+	at org.h2.command.CommandContainer.query(CommandContainer.java:250)
+	at org.h2.command.Command.executeQuery(Command.java:190)
+	at org.h2.jdbc.JdbcPreparedStatement.executeQuery(JdbcPreparedStatement.java:128)
+	at com.onlinequizsystem.dao.QuizDAO.getQuizById(QuizDAO.java:52)
+	at com.onlinequizsystem.controller.QuizController.getQuizById(QuizController.java:35)
+	at com.onlinequizsystem.Main.testQuiz(Main.java:92)
+	at com.onlinequizsystem.Main.runCommandLine(Main.java:36)
+	at com.onlinequizsystem.Main.main(Main.java:18)
